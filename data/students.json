@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Darshana Ujad",
+        "email": "darshana@example.com",
+        "course": "MCA"
+    },
+    {
+        "id": 3,
+        "name": "Sarthak Joshi",
+        "email": "sarthak@example.com",
+        "course": "MCA"
+    },
+    {
+        "id": 4,
+        "name": "Trupti Ujad",
+        "email": "trupti@example.com",
+        "course": "MSC"
+    },
+    {
+        "id": 5,
+        "name": "Rudraksha Ujad",
+        "email": "rudraksha@email.com",
+        "course": "MA"
+    }
+]

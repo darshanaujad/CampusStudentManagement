@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Student Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Campus Student Management</h1>
+    <p>A simple REST API application using PHP and JSON</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Add Student</h2>
+      <form id="studentForm">
+        <label for="name">Student name</label>
+        <input id="name" name="name" type="text" required maxlength="80" placeholder="Enter student name">
+
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" required maxlength="120" placeholder="student@example.com">
+
+        <label for="course">Course</label>
+        <input id="course" name="course" type="text" required maxlength="80" placeholder="MCA">
+
+        <button type="submit">Add Student</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+
+    <section class="card">
+      <div class="heading-row">
+        <h2>Student Records</h2>
+        <button id="refreshBtn" class="secondary" type="button">Refresh</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>ID</th><th>Name</th><th>Email</th><th>Course</th><th>Action</th></tr>
+          </thead>
+          <tbody id="studentTable">
+            <tr><td colspan="5">Loading students...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>Campus Application | PHP + JavaScript + JSON</footer>
+  <script src="script.js"></script>
+</body>
+</html>
